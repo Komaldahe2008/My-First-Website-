@@ -1,0 +1,101 @@
+
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <title>Home - Komal Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* Extra styling only for Home Page */
+
+    .hero {
+      margin-top: 30px;
+      background: linear-gradient(to right, #0e1525, #1b263b);
+      padding: 60px 40px;
+      border-radius: 15px;
+      text-align: center;
+      color: white;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+      animation: fadeIn 1.5s ease;
+    }
+
+    .hero h1 {
+      font-size: 45px;
+      font-weight: bold;
+      margin-bottom: 15px;
+      color: #6ee7b7;
+    }
+
+    .hero p {
+      font-size: 20px;
+      color: #d8e3f0;
+    }
+
+    .btn-box {
+      margin-top: 25px;
+    }
+
+    .btn {
+      background: linear-gradient(45deg, #6ee7b7, #22d3ee);
+      color: #000;
+      padding: 12px 25px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: bold;
+      margin: 10px;
+      display: inline-block;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      transform: scale(1.08);
+      box-shadow: 0 0 15px #6ee7b7;
+    }
+
+    /* Fade animation */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body>
+<div class="container">
+
+  <!-- Navigation -->
+  <header>
+    <h2>DAHE KOMAL</h2>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="education.html">Education</a>
+      <a href="skills.html">Skills</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Beautiful Hero Section -->
+  <div class="hero">
+    <h1>Welcome to My Portfolio 👋</h1>
+    <p>
+      I am <b>Komal Anil Dahe</b><br>
+      FY B.Tech Electrical Engineering Student<br>
+      Passionate about Technology, Coding & Web Development.
+    </p>
+
+    <div class="btn-box">
+      <a href="about.html" class="btn">About Me</a>
+      <a href="education.html" class="btn">My Education</a>
+      <a href="skills.html" class="btn">My Skills</a>
+    </div>
+  </div>
+
+  
+
+</div>
+</body>
+</html>
